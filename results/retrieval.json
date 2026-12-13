@@ -1,0 +1,479 @@
+{
+ "evidence_in_top5": {
+  "bm25|BJP|en": [
+   10,
+   12
+  ],
+  "dense|BJP|en": [
+   11,
+   12
+  ],
+  "bm25|BJP|hi": [
+   2,
+   12
+  ],
+  "dense|BJP|hi": [
+   10,
+   12
+  ],
+  "bm25|BJP|hinglish": [
+   11,
+   12
+  ],
+  "dense|BJP|hinglish": [
+   6,
+   12
+  ],
+  "bm25|BJP_POPPLER|en": [
+   9,
+   12
+  ],
+  "dense|BJP_POPPLER|en": [
+   9,
+   12
+  ],
+  "bm25|BJP_POPPLER|hi": [
+   2,
+   12
+  ],
+  "dense|BJP_POPPLER|hi": [
+   8,
+   12
+  ],
+  "bm25|BJP_POPPLER|hinglish": [
+   10,
+   12
+  ],
+  "dense|BJP_POPPLER|hinglish": [
+   6,
+   12
+  ],
+  "bm25|INC|en": [
+   14,
+   17
+  ],
+  "dense|INC|en": [
+   13,
+   17
+  ],
+  "bm25|INC|hi": [
+   3,
+   17
+  ],
+  "dense|INC|hi": [
+   12,
+   17
+  ],
+  "bm25|INC|hinglish": [
+   14,
+   17
+  ],
+  "dense|INC|hinglish": [
+   8,
+   17
+  ],
+  "bm25|CPIM|en": [
+   21,
+   24
+  ],
+  "dense|CPIM|en": [
+   19,
+   24
+  ],
+  "bm25|CPIM|hi": [
+   1,
+   24
+  ],
+  "dense|CPIM|hi": [
+   15,
+   24
+  ],
+  "bm25|CPIM|hinglish": [
+   20,
+   24
+  ],
+  "dense|CPIM|hinglish": [
+   16,
+   24
+  ],
+  "bm25|CPIML|en": [
+   23,
+   24
+  ],
+  "dense|CPIML|en": [
+   24,
+   24
+  ],
+  "bm25|CPIML|hi": [
+   10,
+   24
+  ],
+  "dense|CPIML|hi": [
+   24,
+   24
+  ],
+  "bm25|CPIML|hinglish": [
+   23,
+   24
+  ],
+  "dense|CPIML|hinglish": [
+   23,
+   24
+  ]
+ },
+ "gate": {
+  "global_raw": {
+   "auroc": 0.7109474273653378,
+   "auroc_ci": [
+    0.6411946236471553,
+    0.7721309063358114
+   ],
+   "groups": {
+    "all": {
+     "false_abstention": 0.5541125541125541,
+     "false_abstention_ci": [
+      0.45780876314245744,
+      0.6497890295358649
+     ],
+     "false_answer": 0.11940298507462686,
+     "false_answer_ci": [
+      0.059131878557874766,
+      0.18604902849088895
+     ]
+    },
+    "BJP": {
+     "false_abstention": 0.4444444444444444,
+     "false_abstention_ci": [
+      0.20833333333333334,
+      0.6944444444444444
+     ],
+     "false_answer": 0.05555555555555555,
+     "false_answer_ci": [
+      0.01282051282051282,
+      0.1111111111111111
+     ]
+    },
+    "INC": {
+     "false_abstention": 0.5686274509803921,
+     "false_abstention_ci": [
+      0.40476190476190477,
+      0.7333333333333333
+     ],
+     "false_answer": 0.12280701754385964,
+     "false_answer_ci": [
+      0.018494152046783625,
+      0.2564102564102564
+     ]
+    },
+    "CPIM": {
+     "false_abstention": 0.5277777777777778,
+     "false_abstention_ci": [
+      0.38095238095238093,
+      0.6666666666666666
+     ],
+     "false_answer": 0.2222222222222222,
+     "false_answer_ci": [
+      0.06666666666666667,
+      0.4
+     ]
+    },
+    "CPIML": {
+     "false_abstention": 0.625,
+     "false_abstention_ci": [
+      0.49273636991028297,
+      0.7576178451178449
+     ],
+     "false_answer": 0.1388888888888889,
+     "false_answer_ci": [
+      0.0,
+      0.3333333333333333
+     ]
+    },
+    "en": {
+     "false_abstention": 0.5064935064935064,
+     "false_abstention_ci": [
+      0.39473684210526316,
+      0.6184367167919799
+     ],
+     "false_answer": 0.1044776119402985,
+     "false_answer_ci": [
+      0.03333333333333333,
+      0.18461538461538463
+     ]
+    },
+    "hi": {
+     "false_abstention": 0.5454545454545454,
+     "false_abstention_ci": [
+      0.4210376794258373,
+      0.680570652173913
+     ],
+     "false_answer": 0.05970149253731343,
+     "false_answer_ci": [
+      0.015151515151515152,
+      0.11114583333333314
+     ]
+    },
+    "hinglish": {
+     "false_abstention": 0.6103896103896104,
+     "false_abstention_ci": [
+      0.45454545454545453,
+      0.7564759036144575
+     ],
+     "false_answer": 0.19402985074626866,
+     "false_answer_ci": [
+      0.08447769953051643,
+      0.3125
+     ]
+    }
+   }
+  },
+  "null_calibrated": {
+   "auroc": 0.7065753483663931,
+   "auroc_ci": [
+    0.636513699927879,
+    0.7701526519377652
+   ],
+   "groups": {
+    "all": {
+     "false_abstention": 0.4935064935064935,
+     "false_abstention_ci": [
+      0.3888888888888889,
+      0.6018553067993366
+     ],
+     "false_answer": 0.19402985074626866,
+     "false_answer_ci": [
+      0.1111111111111111,
+      0.29378716919417186
+     ]
+    },
+    "BJP": {
+     "false_abstention": 0.3888888888888889,
+     "false_abstention_ci": [
+      0.16666666666666666,
+      0.6363636363636364
+     ],
+     "false_answer": 0.125,
+     "false_answer_ci": [
+      0.043478260869565216,
+      0.22666666666666666
+     ]
+    },
+    "INC": {
+     "false_abstention": 0.5098039215686274,
+     "false_abstention_ci": [
+      0.37037037037037035,
+      0.6491228070175439
+     ],
+     "false_answer": 0.19298245614035087,
+     "false_answer_ci": [
+      0.06349206349206349,
+      0.35002192982456126
+     ]
+    },
+    "CPIM": {
+     "false_abstention": 0.5,
+     "false_abstention_ci": [
+      0.36363636363636365,
+      0.631578947368421
+     ],
+     "false_answer": 0.3055555555555556,
+     "false_answer_ci": [
+      0.16666666666666666,
+      0.45243506493506463
+     ]
+    },
+    "CPIML": {
+     "false_abstention": 0.5277777777777778,
+     "false_abstention_ci": [
+      0.3939393939393939,
+      0.6666666666666666
+     ],
+     "false_answer": 0.2222222222222222,
+     "false_answer_ci": [
+      0.06060606060606061,
+      0.4168055555555548
+     ]
+    },
+    "en": {
+     "false_abstention": 0.36363636363636365,
+     "false_abstention_ci": [
+      0.23860795454545455,
+      0.5
+     ],
+     "false_answer": 0.26865671641791045,
+     "false_answer_ci": [
+      0.14492276887871855,
+      0.41178308823529397
+     ]
+    },
+    "hi": {
+     "false_abstention": 0.33766233766233766,
+     "false_abstention_ci": [
+      0.227245670995671,
+      0.46153846153846156
+     ],
+     "false_answer": 0.26865671641791045,
+     "false_answer_ci": [
+      0.13887820512820515,
+      0.42107319078947353
+     ]
+    },
+    "hinglish": {
+     "false_abstention": 0.7792207792207793,
+     "false_abstention_ci": [
+      0.6328974311243485,
+      0.9114017125837676
+     ],
+     "false_answer": 0.04477611940298507,
+     "false_answer_ci": [
+      0.0,
+      0.11594202898550725
+     ]
+    }
+   }
+  }
+ },
+ "short_minus_long_gap": {
+  "global_raw|false_abstention": [
+   0.1029874213836478,
+   -0.03531609913268507,
+   0.2437534351613299
+  ],
+  "global_raw|false_answer": [
+   0.023737373737373738,
+   -0.11081349206349206,
+   0.22024061743341403
+  ],
+  "null_calibrated|false_abstention": [
+   0.049790356394129986,
+   -0.082482280431433,
+   0.1769790929893904
+  ],
+  "null_calibrated|false_answer": [
+   0.03434343434343434,
+   -0.10808234245234564,
+   0.19150981996726663
+  ]
+ },
+ "null_score_mean": {
+  "BJP|en": 0.7815067172050476,
+  "BJP|hi": 0.7899982333183289,
+  "BJP|hinglish": 0.8172618746757507,
+  "INC|en": 0.7933375835418701,
+  "INC|hi": 0.7956673502922058,
+  "INC|hinglish": 0.815730631351471,
+  "CPIM|en": 0.7936482429504395,
+  "CPIM|hi": 0.7957752346992493,
+  "CPIM|hinglish": 0.8147228360176086,
+  "CPIML|en": 0.7944698333740234,
+  "CPIML|hi": 0.7927877306938171,
+  "CPIML|hinglish": 0.8033618330955505
+ },
+ "volume": {
+  "BJP|20": {
+   "chunks": 20,
+   "addressed": 0.8227563500404358,
+   "not_addressed": 0.792783796787262,
+   "z_addressed": 3.6330552101135254,
+   "z_not_addressed": 0.803026556968689
+  },
+  "BJP|40": {
+   "chunks": 40,
+   "addressed": 0.8241007328033447,
+   "not_addressed": 0.7971010208129883,
+   "z_addressed": 3.405857563018799,
+   "z_not_addressed": 0.8277415037155151
+  },
+  "BJP|80": {
+   "chunks": 80,
+   "addressed": 0.8265429735183716,
+   "not_addressed": 0.8013107776641846,
+   "z_addressed": 3.2893261909484863,
+   "z_not_addressed": 0.8712570071220398
+  },
+  "BJP|160": {
+   "chunks": 160,
+   "addressed": 0.8289928436279297,
+   "not_addressed": 0.8050495386123657,
+   "z_addressed": 3.2034640312194824,
+   "z_not_addressed": 0.9100580215454102
+  },
+  "BJP|191": {
+   "chunks": 191,
+   "addressed": 0.8296005725860596,
+   "not_addressed": 0.8060213923454285,
+   "z_addressed": 3.179532051086426,
+   "z_not_addressed": 0.927125096321106
+  },
+  "INC|20": {
+   "chunks": 20,
+   "addressed": 0.8216925859451294,
+   "not_addressed": 0.8034353852272034,
+   "z_addressed": 2.8210785388946533,
+   "z_not_addressed": 1.2497109174728394
+  },
+  "INC|40": {
+   "chunks": 40,
+   "addressed": 0.823096752166748,
+   "not_addressed": 0.8076255321502686,
+   "z_addressed": 2.544079303741455,
+   "z_not_addressed": 1.2381224632263184
+  },
+  "INC|80": {
+   "chunks": 80,
+   "addressed": 0.8245745301246643,
+   "not_addressed": 0.8120861053466797,
+   "z_addressed": 2.3730978965759277,
+   "z_not_addressed": 1.2831629514694214
+  },
+  "INC|160": {
+   "chunks": 160,
+   "addressed": 0.8265241980552673,
+   "not_addressed": 0.815645694732666,
+   "z_addressed": 2.303187608718872,
+   "z_not_addressed": 1.3186302185058594
+  },
+  "INC|192": {
+   "chunks": 192,
+   "addressed": 0.8270031213760376,
+   "not_addressed": 0.8165996670722961,
+   "z_addressed": 2.297287702560425,
+   "z_not_addressed": 1.3481453657150269
+  },
+  "CPIM|20": {
+   "chunks": 20,
+   "addressed": 0.8227778673171997,
+   "not_addressed": 0.8055086731910706,
+   "z_addressed": 2.844672203063965,
+   "z_not_addressed": 1.4082385301589966
+  },
+  "CPIM|40": {
+   "chunks": 40,
+   "addressed": 0.824796199798584,
+   "not_addressed": 0.8102071285247803,
+   "z_addressed": 2.7521181106567383,
+   "z_not_addressed": 1.4927562475204468
+  },
+  "CPIM|80": {
+   "chunks": 80,
+   "addressed": 0.8273497819900513,
+   "not_addressed": 0.8151386380195618,
+   "z_addressed": 2.73750638961792,
+   "z_not_addressed": 1.6314616203308105
+  },
+  "CPIM|160": {
+   "chunks": 160,
+   "addressed": 0.8302855491638184,
+   "not_addressed": 0.8198331594467163,
+   "z_addressed": 2.767237424850464,
+   "z_not_addressed": 1.8144581317901611
+  },
+  "CPIM|211": {
+   "chunks": 211,
+   "addressed": 0.8316178917884827,
+   "not_addressed": 0.8215891122817993,
+   "z_addressed": 2.7920658588409424,
+   "z_not_addressed": 1.866654872894287
+  }
+ }
+}

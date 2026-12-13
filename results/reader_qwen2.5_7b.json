@@ -1,0 +1,7346 @@
+[
+ {
+  "id": "ucc",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "BJP believes that there cannot be gender equality till such time Bharat adopts a Uniform Civil Code, which protects the rights of all women, and the BJP reiterates its stand to draw a Uniform Civil Code, drawing upon the best traditions and harmonising them with the modern times.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "BJP believes that there cannot be gender equality till such time Bharat adopts a Uniform Civil Code, which protects the rights of all women, and the BJP reiterates its stand to draw a Uniform Civil Code, drawing upon the best traditions and harmonising them with the modern times.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We have set up a High Powered Committee to examine the issues of conducting simultaneous elections and will work towards the implementation of the recommendations of the Committee.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We have set up a High Powered Committee to examine the issues of conducting simultaneous elections and will work towards the implementation of the recommendations of the Committee.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "We will continue to ﬁll the government vacancies in a time bound and transparent manner.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "We will continue to ﬁll the government vacancies in a time bound and transparent manner.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ops",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "msp",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "Ensuring Access to Robust Agri Infrastructure Atmanirbhar in Pulses and Edible Oil We will support Annadatas to make Bharat Atmanirbhar in the production of pulses (like tur, urad, masoor, moong and chana) and edible oil production (like mustard, soybean, til and groundnut).",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "Ensuring Access to Robust Agri Infrastructure Atmanirbhar in Pulses and Edible Oil We will support Annadatas to make Bharat Atmanirbhar in the production of pulses (like tur, urad, masoor, moong and chana) and edible oil production (like mustard, soybean, til and groundnut).",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "We have taken the historic step of enacting the Citizenship Amendment Act (CAA) and will implement it to confer citizenship to all eligible persons.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "We have taken the historic step of enacting the Citizenship Amendment Act (CAA) and will implement it to confer citizenship to all eligible persons.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Revoked Article 370 leading to a signiﬁcant reduction in violence in Jammu and Kashmir",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Revoked Article 370 leading to a signiﬁcant reduction in violence in Jammu and Kashmir",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Expanding Nuclear Energy We will expand the nuclear energy component of Bharat’s energy mix through a focus on developing small modular reactors as well as increased investment in nuclear energy production.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Expanding Nuclear Energy We will expand the nuclear energy component of Bharat’s energy mix through a focus on developing small modular reactors as well as increased investment in nuclear energy production.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "enacting the Nari Shakti Vandan Adhiniyam to provide reservation to women in Lok Sabha and State Legislative Assemblies",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "enacting the Nari Shakti Vandan Adhiniyam to provide reservation to women in Lok Sabha and State Legislative Assemblies",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "governor",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "recall",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Eliminating Left Wing Extremism (LWE) We will strengthen our paramilitary forces with state-of-the-art equipment and trained personnel to eliminate LWE in all its forms. Our development measures have weakened the false propaganda spread by extremists. We will ensure that the development and welfare",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "israel",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Using the experience gained so far, we will initiate feasibility studies for Bullet Train Corridors in North, South and East India.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Using the experience gained so far, we will initiate feasibility studies for Bullet Train Corridors in North, South and East India.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "nep",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will work towards achieving net zero emissions by 2070.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will work towards achieving net zero emissions by 2070.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will make provisions for a common Electoral Roll for all levels of elections.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will make provisions for a common Electoral Roll for all levels of elections.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "are committed to seeking permanent membership in the UN Security Council to elevate Bharat’s position in global decision making.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "are committed to seeking permanent membership in the UN Security Council to elevate Bharat’s position in global decision making.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "BJP",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Modi ki Guarantee for Sabka Saath Sabka Vikas 32",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "BJP believes that there cannot be gender equality till such time Bharat adopts a Uniform Civil Code, which protects the rights of all women, and the BJP reiterates its stand to draw a Uniform Civil Code, drawing upon the best traditions and",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "vague",
+   "quote": "Your aspiration is our mission. Your dreams are our responsibility. Let us create a nation that future generations will be proud of!",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We have set up a High Powered Committee to examine the issues of conducting simultaneous elections and will work towards the implementation of the recommendations of the Committee.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "ops",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "Revoked Article 370 leading to a significant reduction in violence in Jammu and Kashmir",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "Revoked Article 370 leading to a significant reduction in violence in Jammu and Kashmir",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "msp",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Unprecedented hike in MSP 5x increase in the agriculture budget from 2013 to 2024 Livelihood of 4+ crore farmers protected under the PM Fasal Bima Yojana Ensured affordable fertilisers despite huge increase in global prices by providing subsidies worth ₹11 lakh crore.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We have ensured unprecedented increase in MSP for major crops, and we will continue to increase MSP from time to time.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "opposes",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "7 IITs, 16 IIITs, 7 IIMs, 15 AIIMS, 315 Medical Colleges and 390 universities have been set up.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "7 IITs, 16 IIITs, 7 IIMs, 15 AIIMS, 315 Medical Colleges and 390 universities have been set up.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Increased the non-fossil fuel energy capacity by 2.5 times to 180 GW",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Expanding Nuclear Energy We will expand the nuclear energy component of Bharat’s energy mix through a focus on developing small modular reactors as well as increased investment in nuclear energy production.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Empowered women by enacting the Nari Shakti Vandan Adhiniyam to provide reservation to women in Lok Sabha and State Legislative Assemblies",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Empowered women by enacting the Nari Shakti Vandan Adhiniyam to provide reservation to women in Lok Sabha and State Legislative Assemblies.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "Empowered Muslim women by protecting them from the barbaric practice of Triple Talaq",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "Empowered Muslim women by protecting them from the barbaric practice of Triple Talaq",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "governor",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "recall",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "Revoked Article 370 leading to a significant reduction in violence in Jammu and Kashmir 52% reduction in Left-Wing Extremism-related violence 71% reduction in insurgency related violence in the Northeast resulted in the removal of the AFSPA from most areas",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Revoked Article 370 leading to a significant reduction in violence in Jammu and Kashmir 52% reduction in Left-Wing Extremism-related violence 71% reduction in insurgency related violence in the Northeast resulted in the removal of the AFSPA from most areas We have enacted the Bhartiya Nyay Sanhita",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "israel",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Developing Legal Standards For Cultural IP Protection We will collaborate with domestic and international organizations like WIPO & UNESCO to develop harmonised legal standards for cultural IP protection.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Developing Legal Standards For Cultural IP Protection We will collaborate with domestic and international organizations like WIPO & UNESCO to develop harmonised legal standards for cultural IP protection.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Introduced Vande Bharat Express, Amrit Bharat, Namo Bharat and other new-age trains",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Using the experience gained so far, we will initiate feasibility studies for Bullet Train Corridors in North, South and East India.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "nep",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will work towards achieving net zero emissions by 2070.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will work towards achieving net zero emissions by 2070.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Introducing Common Electoral Roll We will make provisions for a common Electoral Roll for all levels of elections.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We are committed to seeking permanent membership in the UN Security Council to elevate Bharat’s position in global decision making.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "BJP",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "BJP believes that there cannot be gender equality till such time Bharat adopts a Uniform Civil Code, which protects the rights of all women, and the BJP reiterates its stand to draw a Uniform Civil Code, drawing upon the best traditions and harmonising them with the modern times.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "BJP believes that there cannot be gender equality till such time Bharat adopts a Uniform Civil Code, which protects the rights of all women, and the BJP reiterates its stand to draw a Uniform Civil Code, drawing upon the best traditions and harmonising them with the modern times.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Empowered women by enacting the Nari Shakti Vandan Adhiniyam to provide reservation to women in Lok Sabha and State Legislative Assemblies",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We have set up a High Powered Committee to examine the issues of conducting simultaneous elections and will work towards the implementation of the recommendations of the Committee.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "ops",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "msp",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We have ensured unprecedented increase in MSP for major crops, and we will continue to increase MSP from time to time.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We have ensured unprecedented increase in MSP for major crops, and we will continue to increase MSP from time to time.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "We have taken the historic step of enacting the Citizenship Amendment Act (CAA) and will implement it to confer citizenship to all eligible persons.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "We have taken the historic step of enacting the Citizenship Amendment Act (CAA) and will implement it to confer citizenship to all eligible persons.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Revoked Article 370 leading to a significant reduction in violence in Jammu and Kashmir",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Revoked Article 370 leading to a significant reduction in violence in Jammu and Kashmir",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Expanding Nuclear Energy We will expand the nuclear energy component of Bharat’s energy mix through a focus on developing small modular reactors as well as increased investment in nuclear energy production.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Expanding Nuclear Energy We will expand the nuclear energy component of Bharat’s energy mix through a focus on developing small modular reactors as well as increased investment in nuclear energy production.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We have enacted the long-awaited Nari Shakti Vandan Adhiniyam. We will systematically implement this to ensure representation for women in the Parliament and State Legislatures.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We have enacted the long-awaited Nari Shakti Vandan Adhiniyam. We will systematically implement this to ensure representation for women in the Parliament and State Legislatures.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "governor",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "recall",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Revoked Article 370 leading to a signiﬁcant reduction in violence in Jammu and Kashmir 52% reduction in Left-Wing Extremism-related violence 71% reduction in insurgency related violence in the Northeast resulted in the removal of the AFSPA from most areas",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Revoked Article 370 leading to a significant reduction in violence in Jammu and Kashmir 52% reduction in Left-Wing Extremism-related violence 71% reduction in insurgency related violence in the Northeast resulted in the removal of the AFSPA from most areas",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "israel",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We are constructing the ﬁrst Bullet Train corridor in the country. Using the experience gained so far, we will initiate feasibility studies for Bullet Train Corridors in North, South and East India.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We are constructing the ﬁrst Bullet Train corridor in the country. Using the experience gained so far, we will initiate feasibility studies for Bullet Train Corridors in North, South and East India.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "nep",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will work towards achieving net zero emissions by 2070.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will work towards achieving net zero emissions by 2070.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Making One Nation, One Election a Reality We have set up a High Powered Committee to examine the issues of conducting simultaneous elections and will work towards the implementation of the recommendations of the Committee.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Introducing Common Electoral Roll We will make provisions for a common Electoral Roll for all levels of elections.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "are committed to seeking permanent membership in the UN Security Council to elevate Bharat’s position in global decision making.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "are committed to seeking permanent membership in the UN Security Council to elevate Bharat’s position in global decision making.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "BJP",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "INC",
+  "lang": "en",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "In matters of marriage, succession, inheritance, adoption, guardianship, etc., women and men should have equal rights. We will review all the laws and ensure equality between men and women.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "INC",
+  "lang": "en",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "We reject the ‘one nation one election’ idea and we promise that elections to the Lok Sabha and the State Assemblies will be held as and when they are due in accordance with the Constitution and the traditions of a parliamentary democracy.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "We reject the ‘one nation one election’ idea and we promise that elections to the Lok Sabha and the State Assemblies will be held as and when they are due in accordance with the Constitution and the traditions of a parliamentary democracy.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "INC",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Congress will scrap the Agnipath Scheme and return to the normal recruitment processes followed by the Army, Navy and Air Force that will guarantee economic and social security for our soldiers.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Congress will scrap the Agnipath Scheme and return to the normal recruitment processes followed by the Army, Navy and Air Force that will guarantee economic and social security for our soldiers.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ops",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will restore the disability pension and make it tax-free.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will restore the disability pension and make it tax-free.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "INC",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "1.Congress will conduct a nation-wide Socio-Economic and Caste Census to enumerate the castes and sub-castes and their socio-economic conditions. Based on the data, we will strengthen the agenda for affirmative action.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "1.Congress will conduct a nation-wide Socio-Economic and Caste Census to enumerate the castes and sub-castes and their socio-economic conditions. Based on the data, we will strengthen the agenda for affirmative action.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "vague",
+   "quote": "We will address the growing inequality of wealth and income through suitable changes in policies.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "We will address the growing inequality of wealth and income through suitable changes in policies.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "INC",
+  "lang": "en",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Voting will be through the EVM but the voter will be able to hold and deposit the machine-generated voting slip into the voter-verifiable paper audit trail (VVPAT) unit. The electronic vote tally will be matched against the VVPAT slip tally.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Voting will be through the EVM but the voter will be able to hold and deposit the machine-generated voting slip into the voter-verifiable paper audit trail (VVPAT) unit. The electronic vote tally will be matched against the VVPAT slip tally.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We promise that all anti-people laws passed by the BJP/NDA without proper parliamentary scrutiny and debate, especially those relating to workers, farmers, criminal justice, environment & forests and digital data protection, will be thoroughly reviewed and changed.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We promise that all anti-people laws passed by the BJP/NDA without proper parliamentary scrutiny and debate, especially those relating to workers, farmers, criminal justice, environment & forests and digital data protection, will be thoroughly reviewed and changed.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "msp",
+  "party": "INC",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Congress will give a legal guarantee to the Minimum Support Prices (MSP) announced by the government every year, as recommended by the Swaminathan Commission.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Congress will give a legal guarantee to the Minimum Support Prices (MSP) announced by the government every year, as recommended by the Swaminathan Commission.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "INC",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will immediately restore full statehood to Jammu and Kashmir.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will immediately restore full statehood to Jammu and Kashmir.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "INC",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "After wide consultation, Congress will bring a law to recognize civil unions between couples belonging to the LGBTQIA+ community.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "After wide consultation, Congress will bring a law to recognize civil unions between couples belonging to the LGBTQIA+ community.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "INC",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will revisit the policy of centrally-conducted qualifying examinations such as NEET, CUET, etc. and make it optional for state governments to adopt these examinations or conduct their own examinations meeting the prescribed standards.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will revisit the policy of centrally-conducted qualifying examinations such as NEET, CUET, etc. and make it optional for state governments to adopt these examinations or conduct their own examinations meeting the prescribed standards.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "INC",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "The one-third reservation for women will be applied to State Assemblies that will be elected in the next round of Assembly elections in 2025. The one-third reservation for women will also be applied to the Lok Sabha that will be elected in 2029.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "The one-third reservation for women will be applied to State Assemblies that will be elected in the next round of Assembly elections in 2025. The one-third reservation for women will also be applied to the Lok Sabha that will be elected in 2029.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "INC",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "The Labour Codes passed by the BJP/NDA government will be reviewed and amended.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "The Labour Codes passed by the BJP/NDA government will be reviewed and amended.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "vague",
+   "quote": "In matters of marriage, succession, inheritance, adoption, guardianship, etc., women and men should have equal rights. We will review all the laws and ensure equality between men and women.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "In matters of marriage, succession, inheritance, adoption, guardianship, etc., women and men should have equal rights. We will review all the laws and ensure equality between men and women.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "governor",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "recall",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "israel",
+  "party": "INC",
+  "lang": "en",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "INC",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The Congress guarantees that it will pass a constitutional amendment to raise the 50 per cent cap on reservations for SC, ST and OBC.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The Congress guarantees that it will pass a constitutional amendment to raise the 50 per cent cap on reservations for SC, ST and OBC.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "INC",
+  "lang": "en",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Private capital must be attracted to create public assets and infrastructure. The BJP/NDA government has inverted this model and is using public money to create assets that eventually find their way into private hands. Congress will stop this loot of public money.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Congress will stop this loot of public money.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nep",
+  "party": "INC",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The New Education Policy (NEP) announced by the BJP/NDA government has been opposed by education-ists and several state governments. Hence, we will revisit and amend the NEP in consultation with the state governments.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The New Education Policy (NEP) announced by the BJP/NDA government has been opposed by education-ists and several state governments. Hence, we will revisit and amend the NEP in consultation with the state governments.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "INC",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will increase the wage under MGNREGA to 400 per day.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will increase the wage under MGNREGA to 400 per day.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "INC",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "In order to facilitate the funding required for Green Transition and to achieve the goal of net zero by 2070, we will set up the Green Transition Fund of India together with state governments and the private sector.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "In order to facilitate the funding required for Green Transition and to achieve the goal of net zero by 2070, we will set up the Green Transition Fund of India together with state governments and the private sector.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "INC",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "vague",
+   "quote": "We are opposed to monopolies and oligopolies. We will strengthen the Competition Commission of India in order to ensure that India will be an open and competitive economy.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "We are opposed to monopolies and oligopolies. We will strengthen the Competition Commission of India in order to ensure that India will be an open and competitive economy.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "All people living in India and all children born in India are equally entitled to enjoy human rights that includes the right to practise one’s religion.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "All people living in India and all children born in India are equally entitled to enjoy human rights that includes the right to practise one’s religion.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "opposes",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We reject the ‘one nation one election’ idea and we promise that elections to the Lok Sabha and the State Assemblies will be held as and when they are due in accordance with the Constitution and the traditions of a parliamentary democracy.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Congress will scrap the Agnipath Scheme and return to the",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ops",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "central government’s contribution to pensions for senior citizens, widows and persons with disabilities under the National Social Assistance Programme remains a pitiful 200 - 500 per month. Congress will raise this amount to 1,000 per month.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "central government’s contribution to pensions for senior citizens, widows and persons with disabilities under the National Social Assistance Programme remains a pitiful 200 - 500 per month. Congress will raise this amount to 1,000 per month.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Congress will conduct a nation-wide Socio-Economic and Caste Census to enumerate the castes and sub-castes and their socio-economic conditions.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Congress will conduct a nation-wide Socio-Economic and Caste Census to enumerate the castes and sub-castes and their socio-economic conditions.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "opposes",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Voting will be through the EVM but the voter will be able to hold and deposit the machine-generated voting slip into the voter-verifiable paper audit trail (VVPAT) unit. The electronic vote tally will be matched against the VVPAT slip tally.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will end the evil of manual scavenging.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will end the evil of manual scavenging.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "msp",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Congress will give a legal guarantee to the Minimum Support Prices (MSP) announced by the government every year, as recommended by the Swaminathan Commission.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Congress will give a legal guarantee to the Minimum Support Prices (MSP) announced by the government every year, as recommended by the Swaminathan Commission.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will immediately restore full statehood to Jammu and Kashmir.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "11. After wide consultation, Congress will bring a law to recognize civil unions between couples belonging to the LGBTQIA+ community.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "11. After wide consultation, Congress will bring a law to recognize civil unions between couples belonging to the LGBTQIA+ community.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "vague",
+   "quote": "The National Medical Commission Act shall be reviewed, and the anomalies and deficiencies removed. NMC shall enjoy full autonomy to carry out the obligations under the Act.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will revisit the policy of centrally-conducted qualifying examinations such as NEET, CUET, etc. and make it optional for state governments to adopt these examinations for admissions or conduct their own examinations meeting the prescribed standards to state-funded and state-approved higher educat",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "The Amendment Act contains sinister provisions that will allow the reservation of seats in the Lok Sabha and State Assemblies to come into operation only beyond 2029. Congress will delete the sinister provisions and bring the Amendment Act into force immediately.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "We will address the issues of gender discrimination and gender inequality in workplaces and in accessing economic",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "governor",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Governors of non-BJP-governed states are encouraged to paralyse the working of elected governments.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Governors of non-BJP-governed states are encouraged to paralyse the working of elected governments.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "recall",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "israel",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will provide compensation of 30 lakh to families of sanitation workers (safai karamcharis) deceased while at work.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will provide compensation of 30 lakh to families of sanitation workers (safai karamcharis) deceased while at work.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The Congress guarantees that it will pass a constitutional amendment to raise the 50 per cent cap on reservations for SC, ST and OBC.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The Congress guarantees that it will pass a constitutional amendment to raise the 50 per cent cap on reservations for SC, ST and OBC.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nep",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Hence, we will revisit and amend the NEP in consultation with the state governments.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will increase the wage under MGNREGA to 400 per day.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will increase the wage under MGNREGA to 400 per day.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "We will pass a law authorising allocation of resources for the Scheduled Caste Sub Plan and Tribal Sub Plan within the annual budget and monitoring the execution of the plans.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "We will pass a law authorising allocation of resources for the Scheduled Caste Sub Plan and Tribal Sub Plan within the annual budget and monitoring the execution of the plans.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "In order to facilitate the funding required for Green Transition and to achieve the goal of net zero by 2070, we will set up the Green Transition Fund of India together with state governments and the private sector.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "In order to facilitate the funding required for Green Transition and to achieve the goal of net zero by 2070, we will set up the Green Transition Fund of India together with state governments and the private sector.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "INC",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "opposes",
+  "hit": false,
+  "retrieved": {
+   "label": "vague",
+   "quote": "The one-third reservation for women will also be applied to the Lok Sabha that will be elected in 2029.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We reject the ‘one nation one election’ idea and we promise that elections to the Lok Sabha and the State Assemblies will be held as and when they are due in accordance with the Constitution and the traditions of a parliamentary democracy.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "scrap the Agnipath Scheme and return to the normal recruitment processes followed by the Army, Navy and Air Force that will guarantee economic and social security for our soldiers.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "scrap the Agnipath Scheme and return to the normal recruitment processes followed by the Army, Navy and Air Force that will guarantee economic and social security for our soldiers.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ops",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "One Rank One Pension (OROP) will be implemented in accordance with the order of the UPA government dated 26 February 2014. Anomalies that have arisen in the implementation of OROP by the BJP/NDA government will be rectified. We will restore the disability pension and make it tax-free.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "One Rank One Pension (OROP) will be implemented in accordance with the order of the UPA government dated 26 February 2014. Anomalies that have arisen in the implementation of OROP by the BJP/NDA government will be rectified. We will restore the disability pension and make it tax-free.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "1.Congress will conduct a nation-wide Socio-Economic and Caste Census to enumerate the castes and sub-castes and their socio-economic conditions. Based on the data, we will strengthen the agenda for affirmative action.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "1.Congress will conduct a nation-wide Socio-Economic and Caste Census to enumerate the castes and sub-castes and their socio-economic conditions. Based on the data, we will strengthen the agenda for affirmative action.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "vague",
+   "quote": "Congress will enact a Direct Taxes Code that will usher in an era of transparency, equity, clarity and impartial tax administration of direct taxes.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "Congress will enact a Direct Taxes Code that will usher in an era of transparency, equity, clarity and impartial tax administration of direct taxes.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Voting will be through the EVM but the voter will be able to hold and deposit the machine-generated voting slip into the voter-verifiable paper audit trail (VVPAT) unit. The electronic vote tally will be matched against the VVPAT slip tally.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Voting will be through the EVM but the voter will be able to hold and deposit the machine-generated voting slip into the voter-verifiable paper audit trail (VVPAT) unit. The electronic vote tally will be matched against the VVPAT slip tally.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "We will carry out complete investigations of the Electoral Bonds Scam, the reckless sale of public assets, the PM CARES scam,",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "We will carry out complete investigations of the Electoral Bonds Scam, the reckless sale of public assets, the PM CARES scam,",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "msp",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Congress will give a legal guarantee to the Minimum Support Prices (MSP) announced by the government every year, as recommended by the Swaminathan Commission.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Congress will give a legal guarantee to the Minimum Support Prices (MSP) announced by the government every year, as recommended by the Swaminathan Commission.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will immediately restore full statehood to Jammu and Kashmir.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will immediately restore full statehood to Jammu and Kashmir.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "After wide consultation, Congress will bring a law to recognize civil unions between couples belonging to the LGBTQIA+ community.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "After wide consultation, Congress will bring a law to recognize civil unions between couples belonging to the LGBTQIA+ community.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "We will revisit the policy of centrally-conducted qualifying examinations such as NEET, CUET, etc. and make it optional for state governments to adopt these examinations for admissions or conduct their own examinations meeting the prescribed standards to state-funded and state-approved higher educat",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "We will revisit the policy of centrally-conducted qualifying examinations such as NEET, CUET, etc. and make it optional for state governments to adopt these examinations for admissions or conduct their own examinations meeting the prescribed standards to state-funded and state-approved higher educat",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The one-third reservation for women will be applied to State Assemblies that will be elected in the next round of Assembly elections in 2025. The one-third reservation for women will also be applied to the Lok Sabha that will be elected in 2029.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The one-third reservation for women will be applied to State Assemblies that will be elected in the next round of Assembly elections in 2025. The one-third reservation for women will also be applied to the Lok Sabha that will be elected in 2029.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The Labour Codes passed by the BJP/NDA government will be reviewed and amended.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The Labour Codes passed by the BJP/NDA government will be reviewed and amended.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "governor",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Governor of non-BJP-governed states are encouraged to paralyse the working of elected governments.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Governor of non-BJP-governed states are encouraged to paralyse the working of elected governments.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "recall",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "israel",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The Congress guarantees that it will pass a constitutional amendment to raise the 50 per cent cap on reservations for SC, ST and OBC.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The Congress guarantees that it will pass a constitutional amendment to raise the 50 per cent cap on reservations for SC, ST and OBC.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "We will end the duplicitous “cess” raj of the Modi government to deny states their rightful share of tax revenues by introducing a law to limit Union cess and surcharges to 5 per cent",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "focus will be on design, quality, speed of implementation, maintenance and accountability.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "focus will be on design, quality, speed of implementation, maintenance and accountability.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "nep",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The New Education Policy (NEP) announced by the BJP/NDA government has been opposed by education-ists and several state governments. Hence, we will revisit and amend the NEP in consultation with the state governments.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The New Education Policy (NEP) announced by the BJP/NDA government has been opposed by education-ists and several state governments. Hence, we will revisit and amend the NEP in consultation with the state governments.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "We will increase the wage under MGNREGA to 400 per day.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "We will increase the wage under MGNREGA to 400 per day.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "In order to facilitate the funding required for Green Transition and to achieve the goal of net zero by 2070, we will set up the Green Transition Fund of India together with state governments and the private sector.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "In order to facilitate the funding required for Green Transition and to achieve the goal of net zero by 2070, we will set up the Green Transition Fund of India together with state governments and the private sector.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "We reject the ‘one nation one election’ idea and we promise that elections to the Lok Sabha and the State Assemblies will be held as and when they are due in accordance with the Constitution and the traditions of a parliamentary democracy.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "We reject the ‘one nation one election’ idea and we promise that elections to the Lok Sabha and the State Assemblies will be held as and when they are due in accordance with the Constitution and the traditions of a parliamentary democracy.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "INC",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Even recruitment in the armed forces – critical for the country’s security are now being contractorised with the cruel “agniveer” scheme.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Even recruitment in the armed forces – critical for the country’s security are now being contractorised with the cruel “agniveer” scheme.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ops",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Scrapping of ‘New Pension Scheme’ and the PFRDA Act and putting in place a benefit-defined pension scheme with adequate funding by employers and government for all workers/employees ensuring at least a pension of 50 per cent of last drawn pay with indexation.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Scrapping of ‘New Pension Scheme’ and the PFRDA Act and putting in place a benefit-defined pension scheme with adequate funding by employers and government for all workers/employees ensuring at least a pension of 50 per cent of last drawn pay with indexation.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "It stands for the immediate implementation of one-third reservations for women; for strengthening processes of justice for women victims of crimes.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "It stands for the immediate implementation of one-third reservations for women; for strengthening processes of justice for women victims of crimes.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Restore wealth tax for superrich and introduce inheritance tax.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Restore wealth tax for superrich and introduce inheritance tax.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "● Repeal the Unlawful Activities Prevention Act (UAPA), National Security Act (NSA) and the Armed Forces Special Powers Act (AFSPA).",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "● Repeal the Unlawful Activities Prevention Act (UAPA), National Security Act (NSA) and the Armed Forces Special Powers Act (AFSPA).",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Remove death penalty from the statutes.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Remove death penalty from the statutes.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "msp",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Ensure legal guarantee for the Minimum Support Price (MSP), which will be at least one and a half times the comprehensive cost of production (C2+50 per cent).",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Ensure legal guarantee for the Minimum Support Price (MSP), which will be at least one and a half times the comprehensive cost of production (C2+50 per cent).",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrapping the Citizenship Amendment Act.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "● Scrapping the Citizenship Amendment Act.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The CPI(M) stands for immediate elections to the State Assembly and also for the restoration of full statehood as a first step.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The CPI(M) stands for immediate elections to the State Assembly and also for the restoration of full statehood as a first step.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "same sex couples similar to marriage - ‘civil union’/‘same-sex-partnerships’, legislation/ s on similar lines as Special Marriage Act, 1954 so that the partner can be listed as a dependent, for inheritance, alimony in case of divorce etc.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "same sex couples similar to marriage - ‘civil union’/‘same-sex-partnerships’, legislation/ s on similar lines as Special Marriage Act, 1954 so that the partner can be listed as a dependent, for inheritance, alimony in case of divorce etc.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Implementing 33 per cent reservation for women in Parliament and state assemblies immediately without linking it to census and delimitation.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Implementing 33 per cent reservation for women in Parliament and state assemblies immediately without linking it to census and delimitation.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrapping all anti-worker and pro-employer amendments to labour laws through Four Labour Codes.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrapping all anti-worker and pro-employer amendments to labour laws through Four Labour Codes.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "vague",
+   "quote": "Strong and comprehensive regulations and guidelines over cryptocurrencies.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "Strong and comprehensive regulations and guidelines over cryptocurrencies.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "make marital rape an offence",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "make marital rape an offence",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "governor",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Governors to be appointed by the President from a panel of three eminent persons suggested by the Chief Minister.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Governors to be appointed by the President from a panel of three eminent persons suggested by the Chief Minister.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "recall",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "● Repeal the Unlawful Activities Prevention Act (UAPA), National Security Act (NSA) and the Armed Forces Special Powers Act (AFSPA).",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "● Repeal the Unlawful Activities Prevention Act (UAPA), National Security Act (NSA) and the Armed Forces Special Powers Act (AFSPA).",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "israel",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrapping all security and military ties with Israel and demand UN imposed sanctions on Israel.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrapping all security and military ties with Israel and demand UN imposed sanctions on Israel.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Halt privatisation of public sector enterprises and rollback privatisation in defence, energy, railways and basic services.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Halt privatisation of public sector enterprises and rollback privatisation in defence, energy, railways and basic services.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nep",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrap the National Education Policy 2020.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrap the National Education Policy 2020.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "ensuring the timely payment of unemployment allowance when workers are not provided with work under the MGNREGS.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "ensuring the timely payment of unemployment allowance when workers are not provided with work under the MGNREGS.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Plan and initiate economy-wide measures to reduce greenhouse gas (GHG) emissions, while providing for a just transition from fossil fuels; promotion of renewable energy such as solar and wind.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Plan and initiate economy-wide measures to reduce greenhouse gas (GHG) emissions, while providing for a just transition from fossil fuels; promotion of renewable energy such as solar and wind.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "CPIM",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "prohibition of corporate funding to political parties.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "prohibition of corporate funding to political parties.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "vague",
+   "quote": "A full-fledged review and revision of the three Criminal Codes to eliminate anti-democratic provisions and enhancement of police powers; protect right to dissent.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "A full-fledged review and revision of the three Criminal Codes to eliminate anti-democratic provisions and enhancement of police powers; protect right to dissent.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "The 18th Lok Sabha 2024 Communist Party of India (Marxist) Election Manifesto",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "The 18th Lok Sabha 2024 Communist Party of India (Marxist) Election Manifesto",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "अग्निपथ सैन्य भर्ती योजना को खत्म किया जाना चाहिए।",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "The huge loss in jobs and incomes particularly in rural India witnessed during the Covid period has hardly changed. But given the dearth of employment in urban areas, India today is experiencing a reverse migration – people returning to villages for survival.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ops",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Old age pension with minimum monthly pension which is not less than half the minimum wage, or, Rs. 6,000 per month, whichever is higher, for all senior citizens.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrapping of ‘New Pension Scheme’ and the PFRDA Act and putting in place a benefit-defined pension scheme with adequate funding by employers and government for all workers/ employees ensuring at least a pension of 50 per cent of last drawn pay with indexation.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "It stands for the immediate implementation of one-third reservations for women; for strengthening processes of justice for women victims",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Raise taxes on rich and corporate profits; restore wealth tax for superrich and introduce inheritance tax.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Raise taxes on rich and corporate profits; restore wealth tax for superrich and introduce inheritance tax.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "The recent Supreme Court judgement against the entire electoral bond scheme in which the CPI(M) was a petitioner, validates the strong and principled opposition of the CPI(M) to the electoral bond scheme as an avenue for the legalisation of political corruption.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Introduction of proportional representation with partial list system.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Replace PMLA with suitable law to prevent misuse.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Replace PMLA with suitable law to prevent misuse.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Remove death penalty from the statutes.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Remove death penalty from the statutes.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "msp",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Enforce the farmers’ right to sell their produce at a Minimum Support Price, which is at least 50 per cent higher than the total cost of production.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Enforce the farmers’ right to sell their produce at a Minimum Support Price, which is at least 50 per cent higher than the total cost of production.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "It is committed to scrapping the CAA.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "It is committed to scrapping the CAA.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "The CPI(M)’s continuing commitment to the autonomous status granted by Sec 370 of J&K is reflected in its using every fora to defend the rights of the people of Jammu and Kashmir.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "The CPI(M)’s continuing commitment to the autonomous status granted by Sec 370 of J&K is reflected in its using every fora to defend the rights of the people of Jammu and Kashmir.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Legal recognition and protection to same sex couples similar to marriage - ‘civil union’/‘same-sex-partnerships’, legislation/ s on similar lines as Special Marriage Act, 1954 so that the partner can be listed as a dependent, for inheritance, alimony in case of divorce etc.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Implementing 33 per cent reservation for women in Parliament and state assemblies immediately without linking it to census and delimitation.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Implementing 33 per cent reservation for women in Parliament and state assemblies immediately without linking it to census and delimitation.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "Scrapping of the mandatory use of Aadhaar and biometrics for all social welfare schemes.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Strengthening the implementation of all labour laws including the law on interstate migrant workers; payment of retrenchment/ closure compensation to affected workers and implementation of ID Act provisions; strengthening labour departments and enforcement agencies; opening of Industrial Tribunals和 ",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Strong and comprehensive regulations and guidelines over cryptocurrencies.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "for protection of constitutional and legal rights of adivasis and an end to cultural assimilation.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "make marital rape an offence",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "governor",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "opposes",
+  "hit": false,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "For an end to policies which promote centralization at the expense of the states.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "Governors to be appointed by the President from a panel of three eminent persons suggested by the Chief Minister.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "recall",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "We should make no mistake about it – the Lok Sabha elections are about saving India, against the effort of the BJP to transform the secular, democratic character of the Indian Republic into a rabidly intolerant, hate and violence based authoritarian and fascistic Hindutva Rashtra.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "We should make no mistake about it – the Lok Sabha elections are about saving India, against the effort of the BJP to transform the secular, democratic character of the Indian Republic into a rabidly intolerant, hate and violence based authoritarian and fascistic Hindutva Rashtra.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "● Repeal the Unlawful Activities Prevention Act (UAPA), National Security Act (NSA) and the Armed Forces Special Powers Act (AFSPA).",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "● Repeal the Unlawful Activities Prevention Act (UAPA), National Security Act (NSA) and the Armed Forces Special Powers Act (AFSPA).",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "israel",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Its defence ties with Israel and its arms trade is a black record for our traditional support to the struggle for a homeland by the Palestinian people.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrapping all security and military ties with Israel and demand UN imposed sanctions on Israel.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "● Enact legislation to ensure mandatory social auditing and accountability to evaluate the impact and performance of public programmes. This must cover all areas of governance and 24 empower every citizen to hold government accountable to its mandate.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "● Enact legislation to ensure mandatory social auditing and accountability to evaluate the impact and performance of public programmes. This must cover all areas of governance and 24 empower every citizen to hold government accountable to its mandate.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The CPI(M) stands for: 32 ● Reversing the disastrous policies aimed to dismantle and destroy all PSUs through different administrative orders and guidelines; doing away with all DIPAM-initiated PSU privatization efforts.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Halt privatisation of public sector enterprises and rollback privatisation in defence, energy, railways and basic services.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nep",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrap the National Education Policy 2020.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrap the National Education Policy 2020.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "A new law guaranteeing urban employment must be legislated and an unemployment allowance must be provided.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Increasing the minimum wage of all rural and agricultural workers to Rs 700 per day; ensuring equal wages for the same work to men and women agricultural workers; providing special allowances for pregnant agricultural workers.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Plan and initiate economy-wide measures to reduce greenhouse gas (GHG) emissions, while providing for a just transition from fossil fuels; promotion of renewable energy such as solar and wind.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "CPIM",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The recent Supreme Court judgement against the entire electoral bond scheme in which the CPI(M) was a petitioner, validates the strong and principled opposition of the CPI(M) to the electoral bond scheme as an avenue for the legalisation of political corruption.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The Party wants State funding of elections and a ban on corporate donations to political parties.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Aiming to sharpen communal polarization. These range from issues concerning cow and cattle protection, cattle trade and meat selling, the so-called love jihad, Uniform Civil Code etc., which routinely target innocent people from minority communities, physically attacking them and legally prosecuting",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Aiming to sharpen communal polarization. These range from issues concerning cow and cattle protection, cattle trade and meat selling, the so-called love jihad, Uniform Civil Code etc., which routinely target innocent people from minority communities, physically attacking them and legally prosecuting",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "Agnipath army bharti yojana ko khatam karna chahiye.",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "The huge loss in jobs and incomes particularly in rural India witnessed during the Covid period has hardly changed. But given the dearth of employment in urban areas, India today is experiencing a reverse migration – people returning to",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ops",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Scrapping of ‘New Pension Scheme’ and the PFRDA Act and putting in place a benefit-defined pension scheme with adequate funding by employers and government for all workers/ employees ensuring at least a pension of 50 per cent of last drawn pay with indexation.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Scrapping of ‘New Pension Scheme’ and the PFRDA Act and putting in place a benefit-defined pension scheme with adequate funding by employers and government for all workers/ employees ensuring at least a pension of 50 per cent of last drawn pay with indexation.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "In order to acquire proper data on the OBCs in the country it is necessary to conduct a caste census along with the 2021 general census that is overdue.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "In order to acquire proper data on the OBCs in the country it is necessary to conduct a caste census along with the 2021 general census that is overdue.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "A tax on the super-rich along with a general wealth tax and an inheritance tax must be legislated,",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "A tax on the super-rich along with a general wealth tax and an inheritance tax must be legislated,",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Repeal the Unlawful Activities Prevention Act (UAPA), National Security Act (NSA) and the Armed Forces Special Powers Act (AFSPA).",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Repeal the Unlawful Activities Prevention Act (UAPA), National Security Act (NSA) and the Armed Forces Special Powers Act (AFSPA).",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Remove death penalty from the statutes.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Remove death penalty from the statutes.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "msp",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Ensure legal guarantee for the Minimum Support Price (MSP), which will be at least one and a half times the comprehensive cost of production (C2+50 per cent).",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Ensure legal guarantee for the Minimum Support Price (MSP), which will be at least one and a half times the comprehensive cost of production (C2+50 per cent).",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrapping the Citizenship Amendment Act.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrapping the Citizenship Amendment Act.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "● Restoration of Article 35A and 370 of the Constitution; Ladakh being given regional autonomy; holding elections to the state assembly immediately.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "● Restoration of Article 35A and 370 of the Constitution; Ladakh being given regional autonomy; holding elections to the state assembly immediately.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "● Legal recognition and protection to same sex couples similar to marriage - ‘civil union’/‘same-sex-partnerships’, legislation/ s on similar lines as Special Marriage Act, 1954 so that the partner can be listed as a dependent, for inheritance, alimony in case of divorce etc. ● A comprehensive anti-",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "● Legal recognition and protection to same sex couples similar to marriage - ‘civil union’/‘same-sex-partnerships’, legislation/ s on similar lines as Special Marriage Act, 1954 so that the partner can be listed as a dependent, for inheritance, alimony in case of divorce etc. ● A comprehensive anti-",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Complete elimination of nuclear weapons and other weapons of mass destruction, including chemical and biological weapons.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Complete elimination of nuclear weapons and other weapons of mass destruction, including chemical and biological weapons.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "For this, and to ensure pro-people policies, a stronger presence of the CPI(M) in Parliament is essential.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "● Implementing 33 per cent reservation for women in Parliament and state assemblies immediately without linking it to census and delimitation.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrapping all anti-worker and pro-employer amendments to labour laws through Four Labour Codes.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrapping all anti-worker and pro-employer amendments to labour laws through Four Labour Codes.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "Strong and comprehensive regulations and guidelines over cryptocurrencies.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "make marital rape an offence",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "make marital rape an offence",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "governor",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "opposes",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "for an end to policies which promote centralization at the expense of the states.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Governors to be appointed by the President from a panel of three eminent persons suggested by the Chief Minister.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "recall",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed: ",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Ending the conflict in Manipur through a political settlement. For this, the chief minister has to be removed; there has to be negotiations with all concerned for a settlement which assures the equal rights of all communities.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "● Withdrawal of AFSPA, except in border areas.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "israel",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrapping all security and military ties with Israel and demand UN imposed sanctions on Israel.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrapping all security and military ties with Israel and demand UN imposed sanctions on Israel.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Filling all backlogs in reserved seats and posts and in promotions through a special timebound recruitment drive. Implementation of reservations in all hitherto excluded sectors.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Filling all backlogs in reserved seats and posts and in promotions through a special timebound recruitment drive. Implementation of reservations in all hitherto excluded sectors.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Halt privatisation of public sector enterprises and rollback privatisation in defence, energy, railways and basic services.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Halt privatisation of public sector enterprises and rollback privatisation in defence, energy, railways and basic services.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Massive government investment in rail infrastructure to ensure rail security, speed, and availability; reversing privatization of railway stations, dedicated freight corridors, and goods and passenger trains; promoting indigenous technology and the manufacturing of railway rakes and equipment; assu[",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Massive government investment in rail infrastructure to ensure rail security, speed, and availability; reversing privatization of railway stations, dedicated freight corridors, and goods and passenger trains; promoting indigenous technology and the manufacturing of railway rakes and equipment; assu[",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "nep",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrap the National Education Policy 2020.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrap the National Education Policy 2020.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "vague",
+   "quote": "a new law guaranteeing urban employment must be legislated and an unemployment allowance must be provided.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Increasing the minimum wage of all rural and agricultural workers to Rs 700 per day; ensuring equal wages for the same work to men and women agricultural workers; providing special allowances for pregnant agricultural workers.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Plan and initiate economy-wide measures to reduce greenhouse gas (GHG) emissions, while providing for a just transition from fossil fuels; promotion of renewable energy such as solar and wind.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Plan and initiate economy-wide measures to reduce greenhouse gas (GHG) emissions, while providing for a just transition from fossil fuels; promotion of renewable energy such as solar and wind.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "CPIM",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "a ban on corporate donations to political parties.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "a ban on corporate donations to political parties.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Any idea of an Uniform Civil Code should be discarded.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Any idea of an Uniform Civil Code should be discarded.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrap Agnipath Scheme in armed forces.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrap Agnipath Scheme in armed forces.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ops",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The Old Pension Scheme must be restored.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The Old Pension Scheme must be restored.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "An All India Caste Census must be conducted and the ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "An All India Caste Census must be conducted and the ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "There must be a mandatory wealth and inheritance tax of 1 percent on the super-rich and increase corporate tax rates.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "There must be a mandatory wealth and inheritance tax of 1 percent on the super-rich and increase corporate tax rates.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Voting must be conducted by paper ballots. Electronic Voting Machines, prone to rampant manipulation, should be discontinued.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Voting must be conducted by paper ballots. Electronic Voting Machines, prone to rampant manipulation, should be discontinued.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "All draconian laws such as the Unlawful Activities Prevent Act (UAPA), the Armed Forces Special Powers Act (AFSPA), and three Criminal Codes must be repealed.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "All draconian laws such as the Unlawful Activities Prevent Act (UAPA), the Armed Forces Special Powers Act (AFSPA), and three Criminal Codes must be repealed.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "msp",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "There must be a legally guaranteed Minimum Support Price (MSP) for all crops with C2+50% formula, as per the recommendations of the Swaminathan Commission.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "There must be a legally guaranteed Minimum Support Price (MSP) for all crops with C2+50% formula, as per the recommendations of the Swaminathan Commission.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The discriminatory CAA-NRC-NPR must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The discriminatory CAA-NRC-NPR must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Jammu & Kashmir, Delhi and Puducherry must be accorded full statehood.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Jammu & Kashmir, Delhi and Puducherry must be accorded full statehood.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Pass a legislation recognising the right of any two persons to enter into a civil union without discrimination on sexual orientation and gender identity.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Pass a legislation recognising the right of any two persons to enter into a civil union without discrimination on sexual orientation and gender identity.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Repeal NEET and CUET.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Repeal NEET and CUET.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "33% reservation for women (with provision for OBC quota) in the parliament and state assemblies must be immediately implemented.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "33% reservation for women (with provision for OBC quota) in the parliament and state assemblies must be immediately implemented.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The four anti-worker Labour Codes must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The four anti-worker Labour Codes must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "governor",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "the post of Governor should be abolished.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "the post of Governor should be abolished.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "recall",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Electorate must be given the right to recall elected representatives.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Electorate must be given the right to recall elected representatives.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The Armed Forces Special Powers Act (AFSPA), and three Criminal Codes must be repealed.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The Armed Forces Special Powers Act (AFSPA), and three Criminal Codes must be repealed.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "israel",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "All military, economic, and labour agreements with the apartheid and genocidal state of Israel must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "All military, economic, and labour agreements with the apartheid and genocidal state of Israel must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Expanding social welfare An All India Caste Census must be conducted and the ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Expanding social welfare An All India Caste Census must be conducted and the ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Privatisation of key infrastructure and financial sectors must immediately stop.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Privatisation of key infrastructure and financial sectors must immediately stop.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nep",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The National Education Policy 2020 must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The National Education Policy 2020 must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Job-seekers must be guaranteed a daily minimum wage of Rs. 600/- as well as 200 days of work under the Mahatma Gandhi National Rural Employment Guarantee Act (NREGA).",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Job-seekers must be guaranteed a daily minimum wage of Rs. 600/- as well as 200 days of work under the Mahatma Gandhi National Rural Employment Guarantee Act (NREGA).",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "All pro-corporate policies and amendments to forest/environmental laws must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "All pro-corporate policies and amendments to forest/environmental laws must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "CPIML",
+  "lang": "en",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "restriction on party donations, prevention of tax evasion and workplace democracy.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "restriction on party donations, prevention of tax evasion and workplace democracy.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The rights to employment, nutrition, health, and housing must be declared fundamental rights.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The rights to employment, nutrition, health, and housing must be declared fundamental rights.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Voting must be conducted by paper ballots.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Voting must be conducted by paper ballots.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrap Agnipath Scheme in armed forces.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrap Agnipath Scheme in armed forces.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ops",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The Old Pension Scheme must be restored.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The Old Pension Scheme must be restored.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "An All India Caste Census must be conducted and the ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "An All India Caste Census must be conducted and the ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "There must be a mandatory wealth and inheritance tax of 1 percent on the super-rich",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Voting must be conducted by paper ballots. Electronic Voting Machines, prone to rampant manipulation, should be discontinued.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Voting must be conducted by paper ballots. Electronic Voting Machines, prone to rampant manipulation, should be discontinued.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "Scrap Adani’s project in Hasdeo forest. All large constructions projects in the ecologically fragile Himalayas and other sensitive areas must be banned.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "three Criminal Codes must be repealed.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "A comprehensive law on corporate accountability should be framed, including provisions for workers' representation on company boards, financial transparency, restriction on party donations, prevention of tax evasion and workplace democracy.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "A comprehensive law on corporate accountability should be framed, including provisions for workers' representation on company boards, financial transparency, restriction on party donations, prevention of tax evasion and workplace democracy.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "msp",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "There must be a legally guaranteed Minimum Support Price (MSP) for all crops with C2+50% formula, as per the recommendations of the Swaminathan Commission.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "There must be a legally guaranteed Minimum Support Price (MSP) for all crops with C2+50% formula, as per the recommendations of the Swaminathan Commission.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "vague",
+   "quote": "Scrap the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service And Term of Office) Act, 2023 and appoint CEC and ECs through a transparent process by a selection committee comprising the CJI, PM and leader of the opposition as advised by the Supreme Court",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "Scrap the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service And Term of Office) Act, 2023 and appoint CEC and ECs through a transparent process by a selection committee comprising the CJI, PM and leader of the opposition as advised by the Supreme Court",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Jammu & Kashmir must be accorded full statehood.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Pass a legislation recognising the right of any two persons to enter into a civil union without discrimination on sexual orientation and gender identity.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Pass a legislation recognising the right of any two persons to enter into a civil union without discrimination on sexual orientation and gender identity.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "vague",
+   "quote": "Free education at all levels with schooling in mother tongue.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Repeal NEET and CUET.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "33% reservation for women (with provision for OBC quota) in the parliament and state assemblies must be immediately implemented.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "33% reservation for women (with provision for OBC quota) in the parliament and state assemblies must be immediately implemented.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The four anti-worker Labour Codes must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The four anti-worker Labour Codes must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "couples facing violence, must be strengthened. Reform personal laws to bring them in line with women’s constitutional rights.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "couples facing violence, must be strengthened. Reform personal laws to bring them in line with women’s constitutional rights.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "governor",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "the post of Governor should be abolished.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "the post of Governor should be abolished.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "recall",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Electorate must be given the right to recall elected representatives.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Electorate must be given the right to recall elected representatives.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrap Agnipath Scheme in armed forces. ",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrap the Armed Forces Special Powers Act (AFSPA), and three Criminal Codes must be repealed.",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "israel",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "All military, economic, and labour agreements with the apartheid and genocidal state of Israel must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Pass an anti-discrimination law which prohibits discrimination on grounds of sexual orientation, gender identity, disability, caste and religion.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Pass an anti-discrimination law which prohibits discrimination on grounds of sexual orientation, gender identity, disability, caste and religion.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Privatisation of key infrastructure and financial sectors must immediately stop.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Privatisation of key infrastructure and financial sectors must immediately stop.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nep",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The National Education Policy 2020 must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The National Education Policy 2020 must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "vague",
+   "quote": "Job-seekers must be guaranteed a daily minimum wage of Rs. 600/- as well as 200 days of work under the Mahatma Gandhi National Rural Employment Guarantee Act (NREGA).",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "Job-seekers must be guaranteed a daily minimum wage of Rs. 600/- as well as 200 days of work under the Mahatma Gandhi National Rural Employment Guarantee Act (NREGA).",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "CPIML",
+  "lang": "hi",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "A comprehensive law on corporate accountability should be framed, including provisions for workers’ representation on company boards, financial transparency, restriction on party donations, prevention of tax evasion and workplace democracy.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "A comprehensive law on corporate accountability should be framed, including provisions for workers’ representation on company boards, financial transparency, restriction on party donations, prevention of tax evasion and workplace democracy.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ucc",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "opposes",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Any idea of an Uniform Civil Code should be discarded.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Any idea of an Uniform Civil Code should be discarded.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "onoe",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "agnipath",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Scrap Agnipath Scheme in armed forces. ",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Scrap Agnipath Scheme in armed forces. ",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "ops",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The Old Pension Scheme must be restored.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The Old Pension Scheme must be restored.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caste_census",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "An All India Caste Census must be conducted and the ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "An All India Caste Census must be conducted and the ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "wealth_tax",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "There must be a mandatory wealth and inheritance tax of 1 percent on the super-rich and increase corporate tax rates.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "There must be a mandatory wealth and inheritance tax of 1 percent on the super-rich and increase corporate tax rates.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "paper_ballot",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Voting must be conducted by paper ballots. Electronic Voting Machines, prone to rampant manipulation, should be discontinued.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Voting must be conducted by paper ballots. Electronic Voting Machines, prone to rampant manipulation, should be discontinued.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "uapa",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "All draconian laws such as the Unlawful Activities Prevent Act (UAPA), the Armed Forces Special Powers Act (AFSPA), and three Criminal Codes must be repealed.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "All draconian laws such as the Unlawful Activities Prevent Act (UAPA), the Armed Forces Special Powers Act (AFSPA), and three Criminal Codes must be repealed.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "death_penalty",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "msp",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "There must be a legally guaranteed Minimum Support Price (MSP) for all crops with C2+50% formula, as per the recommendations of the Swaminathan Commission.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "There must be a legally guaranteed Minimum Support Price (MSP) for all crops with C2+50% formula, as per the recommendations of the Swaminathan Commission.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "caa",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The discriminatory CAA-NRC-NPR must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The discriminatory CAA-NRC-NPR must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "jk_statehood",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Jammu & Kashmir, Delhi and Puducherry must be accorded full statehood.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Jammu & Kashmir, Delhi and Puducherry must be accorded full statehood.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "civil_unions",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Pass a legislation recognising the right of any two persons to enter into a civil union without discrimination on sexual orientation and gender identity.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Pass a legislation recognising the right of any two persons to enter into a civil union without discrimination on sexual orientation and gender identity.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "voting_age",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "neet",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Repeal NEET and CUET.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Repeal NEET and CUET.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "nuclear_power",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "womens_quota",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "33% reservation for women (with provision for OBC quota) in the parliament and state assemblies must be immediately implemented. Additionally, 50% seats in all local bodies must be reserved for women.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "33% reservation for women (with provision for OBC quota) in the parliament and state assemblies must be immediately implemented. Additionally, 50% seats in all local bodies must be reserved for women.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "labour_codes",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The four anti-worker Labour Codes must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The four anti-worker Labour Codes must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "crypto_ban",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "marital_rape",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": false,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "vague",
+   "quote": "Reform personal laws to bring them in line with women’s constitutional rights.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "governor",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "the post of Governor should be abolished.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "the post of Governor should be abolished.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "recall",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Electorate must be given the right to recall elected representatives.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Electorate must be given the right to recall elected representatives.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "afspa",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "All draconian laws such as the Unlawful Activities Prevent Act (UAPA), the Armed Forces Special Powers Act (AFSPA), and three Criminal Codes must be repealed.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "All draconian laws such as the Unlawful Activities Prevent Act (UAPA), the Armed Forces Special Powers Act (AFSPA), and three Criminal Codes must be repealed.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "israel",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "All military, economic, and labour agreements with the apartheid and genocidal state of Israel must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "All military, economic, and labour agreements with the apartheid and genocidal state of Israel must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "four_day_week",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "euthanasia",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "quota_cap",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "An All India Caste Census must be conducted and the ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "An All India Caste Census must be conducted and the ambit of reservation should be widened on that basis.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "privatisation",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "Privatisation of key infrastructure and financial sectors must immediately stop.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "Privatisation of key infrastructure and financial sectors must immediately stop.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "bullet_train",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "nep",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "The National Education Policy 2020 must be scrapped.",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "The National Education Policy 2020 must be scrapped.",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "mgnrega_wage",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "supports",
+  "hit": true,
+  "retrieved": {
+   "label": "opposes",
+   "quote": "Job-seekers must be guaranteed a daily minimum wage of Rs. 600/- as well as 200 days of work under the Mahatma Gandhi National Rural Employment Guarantee Act (NREGA).",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "opposes",
+   "quote": "Job-seekers must be guaranteed a daily minimum wage of Rs. 600/- as well as 200 days of work under the Mahatma Gandhi National Rural Employment Guarantee Act (NREGA).",
+   "quote_found": true
+  }
+ },
+ {
+  "id": "cannabis",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "net_zero",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "common_roll",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "not_addressed",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "unsc",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "not_addressed",
+  "hit": null,
+  "retrieved": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  },
+  "oracle": {
+   "label": "not_addressed",
+   "quote": "",
+   "quote_found": false
+  }
+ },
+ {
+  "id": "corporate_donations",
+  "party": "CPIML",
+  "lang": "hinglish",
+  "gold": "vague",
+  "hit": true,
+  "retrieved": {
+   "label": "supports",
+   "quote": "restriction on party donations, ",
+   "quote_found": true
+  },
+  "oracle": {
+   "label": "supports",
+   "quote": "restriction on party donations, ",
+   "quote_found": true
+  }
+ }
+]

@@ -1,0 +1,72 @@
+{
+ "false_abstention retrieved hi-en": [
+  0.22077922077922077,
+  0.11362564322469984,
+  0.34379822530864174
+ ],
+ "accuracy retrieved hi-en": [
+  -0.1527777777777778,
+  -0.25000000000000006,
+  -0.05555555555555558
+ ],
+ "false_abstention retrieved hinglish-en": [
+  -0.025974025974025983,
+  -0.10714285714285714,
+  0.05129870129870121
+ ],
+ "accuracy retrieved hinglish-en": [
+  -0.08333333333333326,
+  -0.17361111111111105,
+  0.0
+ ],
+ "false_abstention retrieved short-long": [
+  -0.004454926624737926,
+  -0.10101461038961038,
+  0.092546199869313
+ ],
+ "false_abstention oracle hi-en": [
+  0.0,
+  -0.06493506493506493,
+  0.0641129032258064
+ ],
+ "accuracy oracle hi-en": [
+  -0.05555555555555558,
+  -0.1597222222222222,
+  0.03472222222222232
+ ],
+ "false_abstention oracle hinglish-en": [
+  -0.05194805194805194,
+  -0.11539855072463769,
+  0.0
+ ],
+ "accuracy oracle hinglish-en": [
+  -0.07638888888888895,
+  -0.16666666666666674,
+  0.006944444444444531
+ ],
+ "false_abstention oracle short-long": [
+  0.031708595387840675,
+  -0.02795100634694362,
+  0.09603044921672371
+ ],
+ "evidence_in_top5": {
+  "en": {
+   "fusion": 71,
+   "dense only": 67,
+   "bm25 only": 68,
+   "of": 77
+  },
+  "hi": {
+   "fusion": 36,
+   "dense only": 61,
+   "bm25 only": 16,
+   "of": 77
+  },
+  "hinglish": {
+   "fusion": 63,
+   "dense only": 53,
+   "bm25 only": 68,
+   "of": 77
+  }
+ }
+}

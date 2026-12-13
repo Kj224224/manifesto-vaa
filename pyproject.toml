@@ -1,0 +1,19 @@
+[project]
+name = "manifesto-vaa"
+version = "0.1.0"
+description = "Abstention in retrieval-based voting advice over Indian party manifestos"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pymupdf", "rank-bm25", "sentence-transformers", "requests", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
