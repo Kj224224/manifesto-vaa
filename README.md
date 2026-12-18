@@ -22,6 +22,7 @@ the generated Colab notebook.
     python scripts/make_colab.py          # writes colab/run_reader.ipynb for the LLM experiment
     python scripts/analyse_reader.py qwen2.5_7b
     python scripts/compare_languages.py qwen2.5_7b
+    python scripts/rerun_hindi.py qwen2.5:7b dense      # experiment 5, needs Ollama; then "fusion", "summary"
 
 ## Retrieval results (draft labels, 36 statements)
 | Evidence passage in top 5 | English | Hindi | Hinglish |
@@ -44,12 +45,31 @@ the generated Colab notebook.
 - Hindi minus English, wrong abstentions: +0.22 [0.11, 0.33] for 7B and +0.22 [0.11, 0.34] for 3B. The
   gap is +0.00 for both once the evidence is supplied, so it arises in retrieval.
 - Much of it is caused by the fusion used here: BM25 cannot match Hindi queries to English text and its
-  noise displaces good dense results (36/77 fused, 61/77 dense only). The reader has not been rerun
-  with that fixed.
+  noise displaces good dense results (36/77 fused, 61/77 dense only). For 100 of the 144 Hindi
+  questions every BM25 score is zero, so the fused ranking partly follows document order.
 - Vague promises reported as firm positions: 25/48 (7B) and 27/48 (3B); with evidence 31/48 and 33/48.
 - The short manifesto did not suffer more wrong abstentions: -0.14 [-0.22, -0.04] for 7B, 0.00 for 3B.
 - Invented positions where nothing is said: 9% (7B), 19% (3B). Requiring a verbatim quote lowers this to
   7% and 8%, but raises wrong abstentions from 18% to 22% (7B) and from 16% to 57% (3B).
+
+## Hindi rerun with dense-only retrieval (Qwen2.5 7B, 144 questions, draft labels)
+`scripts/rerun_hindi.py` repeats the Hindi questions with only the ranking changed. Both conditions were
+run on the same machine (local Ollama, GTX 1650). The fused run is a control: it matches the pilot's
+Hindi labels on 137 of 144 questions.
+
+| Hindi, 7B | Fused (pilot setup) | Dense only |
+|---|---|---|
+| Evidence in top 5 | 36/77 | 61/77 |
+| Wrongly "not addressed" | 27/77 (35%) | 9/77 (12%) |
+| Invented a position | 8/67 (12%) | 15/67 (22%) |
+| Correct label | 94/144 | 104/144 |
+
+- Wrong abstentions, dense minus fused: -0.23 [-0.33, -0.14]. Against the pilot's English run: +0.01
+  [-0.06, 0.09], so the language gap in wrong abstentions closes.
+- Invented positions, dense minus fused: +0.10 [0.00, 0.22]; against English: +0.18 [0.07, 0.29]. Dense
+  retrieval always returns passages on a nearby topic, and the reader takes some of them as positions.
+- So fixing retrieval moves the Hindi error from wrong abstention towards invented positions. The 3B
+  model was not rerun. The English comparison uses the pilot's run, made on a different machine.
 
 ## Limits
 - "Vague" is the most debatable label, and only 16 party-statement pairs carry it.
